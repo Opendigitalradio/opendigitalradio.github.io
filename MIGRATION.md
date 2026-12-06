@@ -1,0 +1,2 @@
+# Website migration
+Copy these files into the root of the existing GitHub Pages repository. Keep map/, cu_calc/, CNAME, README.md and existing settings. Jekyll must be enabled (no .nojekyll). Pages use the custom odr layout and root-relative URLs. No extra plugins needed. Historical articles are dated; committee, links, contact and hardware should be reviewed. Missing attachments and posts are not included. Old URL aliases are HTML redirects, not HTTP 301. WordPress query-string URLs are not handled. Test the existing tools and all links after deployment.
