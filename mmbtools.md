@@ -27,15 +27,16 @@ The [guide](https://opendigitalradio.github.io/mmbtools-doc/mmbtools.pdf) gives 
 
 ### The tools themselves are:
 
-[**ODR-DabMux**](https://wiki.opendigitalradio.org/ODR-DabMux) implements a DAB multiplexer that combines all audio and data inputs into an ETI output. It can be used off-line (i.e. not real-time) to generate ETI data for later processing, or in a real-time streaming scenario (e.g. in a transmitter).
+[**ODR-DabMux**](https://wiki.opendigitalradio.org/ODR-DabMux) implements a DAB multiplexer that combines all audio and data inputs into an ETI/EDI output. It can be used off-line (i.e. not real-time) to generate ETI data for later processing, or in a real-time streaming scenario (e.g. in a transmitter).
 
-[**ODR-DabMod**](https://wiki.opendigitalradio.org/ODR-DabMod) is a software-defined DAB modulator that receives or reads ETI, and generates modulated I/Q data usable for transmission. It can directly interface the Ettus USRP devices, and can also be used with other SDR signal sources.
+[**ODR-DabMod**](https://wiki.opendigitalradio.org/ODR-DabMod) is a software-defined DAB modulator that receives or reads ETI/EDI, and generates modulated I/Q data usable for transmission. It can directly interface the Ettus USRP devices, and can also be used with other SDR signal sources.
 
 [**ODR-AudioEnc**](https://github.com/Opendigitalradio/ODR-AudioEnc) contains a MPEG-1 Layer II audio encoder that is used to encode audio for the DAB standard and uses [fdk-aac](https://github.com/Opendigitalradio/fdk-aac) to encode for DAB+.
 
 [**ODR-PadEnc**](https://github.com/Opendigitalradio/ODR-PadEnc) can read DLS from a text file and slides from a folder, and prepare the PAD data stream for injection into the audio encoder.
 
-The tools can be easily installed on a debian stable system following the [install script](https://github.com/mpbraendli/mmbtools-aux/tree/master/installer). It is also possible to install the tools using the [PyBOMBS recipes](https://github.com/Opendigitalradio/DAB-recipes) contributed by [David Lutton](https://github.com/DavidLutton). The release tarballs are available [here](/odr-mmbtools-releases/).
+Packages are available for debian for easy installation.
+It is also possible to install the tools using the [PyBOMBS recipes](https://github.com/Opendigitalradio/DAB-recipes) contributed by [David Lutton](https://github.com/DavidLutton).
 
 ### Help needed
 
